@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin Dashboard — InnovateTech</title>
+  <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+<body class="dashboard-layout">
+  <aside class="sidebar" role="navigation" aria-label="Sidebar">
+    <div class="sidebar-top">
+      <h2 class="brand">⬢ InnovateAdmin</h2>
+      <nav class="side-nav" aria-label="Main">
+        <ul>
+          <li class="active"><a href="#">🏠 Dashboard</a></li>
+          <li><a href="#">📦 Products</a></li>
+          <li><a href="#">🧾 Orders</a></li>
+          <li><a href="#">👥 Users</a></li>
+          <li><a href="#">⚙ Settings</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="profile">
+      <img src="images/user-avatar.png" alt="User avatar" />
+      <div>
+        <p class="name">Amit Verma</p>
+        <p class="role">Admin</p>
+      </div>
+    </div>
+  </aside>
+
+  <header class="dash-header" role="banner">
+    <div class="header-inner">
+      <h1>Dashboard</h1>
+      <div class="header-actions">
+        <label class="search">
+          <input type="search" placeholder="Search..." />
+        </label>
+
+        <div class="notifications" tabindex="0" aria-haspopup="true" aria-expanded="false">
+          🔔 <span class="badge">3</span>
+          <div class="dropdown" role="menu" aria-label="Notifications">
+            <p class="muted">No new notifications</p>
+          </div>
+        </div>
+
+        <div class="user-dropdown" tabindex="0" aria-haspopup="true">
+          <img src="images/user-avatar.png" alt="Amit Verma" />
+          <div class="dropdown">
+            <a href="#">Profile</a>
+            <a href="#">Sign out</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-area">
+    <section class="stats-grid" aria-label="Key metrics">
+      <article class="stat-card">
+        <h3>Revenue</h3>
+        <p class="value">₹1,250,000</p>
+        <p class="meta">+12% from last month</p>
+      </article>
+      <article class="stat-card">
+        <h3>Users</h3>
+        <p class="value">8,420</p>
+        <p class="meta">+3% from last month</p>
+      </article>
+      <article class="stat-card">
+        <h3>Orders</h3>
+        <p class="value">1,120</p>
+        <p class="meta">-1% from last month</p>
+      </article>
+      <article class="stat-card">
+        <h3>Growth</h3>
+        <p class="value">7.4%</p>
+        <p class="meta">Stable</p>
+      </article>
+    </section>
+
+    <section class="tables">
+      <div class="table-card">
+        <h2>Recent Orders</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Order ID</th><th>Customer</th><th>Product</th><th>Amount</th><th>Status</th><th>Date</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>#1001</td><td>Rahul K</td><td>Pro App</td><td>₹12,500</td><td><span class="badge success">Delivered</span></td><td>2025-09-12</td></tr>
+              <tr><td>#1002</td><td>Riya S</td><td>Starter Site</td><td>₹5,000</td><td><span class="badge warning">Processing</span></td><td>2025-09-11</td></tr>
+              <tr><td>#1003</td><td>Aman P</td><td>E-commerce</td><td>₹45,000</td><td><span class="badge danger">Cancelled</span></td><td>2025-09-10</td></tr>
+              <tr><td>#1004</td><td>Meera T</td><td>Mobile App</td><td>₹32,000</td><td><span class="badge success">Delivered</span></td><td>2025-09-09</td></tr>
+              <tr><td>#1005</td><td>Karan D</td><td>Consulting</td><td>₹8,000</td><td><span class="badge info">Quote</span></td><td>2025-09-08</td></tr>
+              <tr><td>#1006</td><td>Arjun M</td><td>Website</td><td>₹9,500</td><td><span class="badge success">Delivered</span></td><td>2025-09-08</td></tr>
+              <tr><td>#1007</td><td>Sana L</td><td>Redesign</td><td>₹18,000</td><td><span class="badge warning">Processing</span></td><td>2025-09-07</td></tr>
+              <tr><td>#1008</td><td>Vikas B</td><td>Starter Site</td><td>₹4,500</td><td><span class="badge success">Delivered</span></td><td>2025-09-06</td></tr>
+            </tbody>
+            <tfoot>
+              <tr><td colspan="6">Showing 8 of 128 orders</td></tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+
+      <div class="table-card">
+        <h2>User Analytics</h2>
+        <table class="analytics">
+          <thead>
+            <tr><th>User Type</th><th>Count</th><th>Percentage</th><th>Trend</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Free</td><td>5,900</td><td>70%</td><td>▲ 2%</td></tr>
+            <tr><td>Pro</td><td>1,300</td><td>15%</td><td>▲ 1%</td></tr>
+            <tr><td>Enterprise</td><td>1,220</td><td>15%</td><td>—</td></tr>
+          </tbody>
+          <tfoot><tr><td colspan="4">Total users: 8,420</td></tr></tfoot>
+        </table>
+      </div>
+    </section>
+
+    <section class="quick-actions">
+      <h2>Quick Actions</h2>
+      <form class="product-form" action="#" method="post">
+        <fieldset>
+          <legend>Product Information</legend>
+          <label>Product Name<input type="text" required /></label>
+          <label>Category
+            <select><option>Software</option><option>Service</option></select>
+          </label>
+          <label>Price<input type="number" min="0" /></label>
+          <label>SKU<input pattern="[A-Z0-9\-]+" placeholder="ABC-123" /></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Inventory</legend>
+          <label>Stock Quantity<input type="number" min="0" /></label>
+          <label>Reorder Level<input type="number" min="0" /></label>
+          <label>Supplier
+            <select><option>Supplier A</option><option>Supplier B</option></select>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Media</legend>
+          <label>Product Image<input type="file" accept="image/*" /></label>
+          <label><input type="checkbox" /> Featured Product</label>
+          <p>Status:
+            <label><input type="radio" name="status" checked /> Active</label>
+            <label><input type="radio" name="status" /> Inactive</label>
+          </p>
+        </fieldset>
+
+        <div class="form-actions">
+          <button class="btn">Save</button>
+          <button class="btn ghost">Cancel</button>
+        </div>
+      </form>
+    </section>
+
+  </main>
+</body>
+</html>

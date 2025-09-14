@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="InnovateTech Solutions — Modern web & mobile solutions" />
+  <link rel="icon" href="images/favicon.ico" />
+  <title>InnovateTech Solutions — Home</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="page-layout">
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/logo.png" alt="InnovateTech Solutions logo" />
+        <span class="sr-only">InnovateTech Solutions</span>
+      </a>
+
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="main-nav">
+        <span class="hamburger" aria-hidden="true"></span>
+        <span class="visually-hidden">Toggle navigation</span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" role="navigation" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#services">Services</a></li>
+        </ul>
+      </nav>
+
+      <a class="cta btn" href="#contact">Get Started</a>
+    </div>
+  </header>
+
+  <main class="site-main" role="main">
+    <!-- Hero -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero-content">
+        <h1>We build digital products that matter</h1>
+        <p class="lead">InnovateTech Solutions designs scalable web & mobile applications that accelerate growth.</p>
+        <div class="hero-ctas">
+          <a class="btn primary" href="contact.html">Start a Project</a>
+          <a class="btn ghost" href="#services">Our Services</a>
+        </div>
+      </div>
+      <figure class="hero-figure" aria-hidden="false">
+        <img src="images/hero-image.jpg" alt="Team collaborating on a product design" />
+      </figure>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services" aria-labelledby="services-heading">
+      <div class="container">
+        <h2 id="services-heading">Our Services</h2>
+        <p class="section-intro">From idea to scale — we cover full product lifecycle.</p>
+
+        <div class="services-grid">
+          <article class="service-card" aria-labelledby="s1">
+            <span class="badge">New</span>
+            <img src="images/team-photos/placeholder-1.png" alt="" aria-hidden="true"/>
+            <h3 id="s1">Product Strategy</h3>
+            <p>Roadmaps, discovery workshops and product-market fit analysis.</p>
+            <a class="learn-more" href="#">Learn More →</a>
+          </article>
+
+          <article class="service-card" aria-labelledby="s2">
+            <img src="images/team-photos/placeholder-2.png" alt="" aria-hidden="true"/>
+            <h3 id="s2">Web Development</h3>
+            <p>Modern responsive websites and web apps using latest standards.</p>
+            <a class="learn-more" href="#">Learn More →</a>
+          </article>
+
+          <article class="service-card" aria-labelledby="s3">
+            <img src="images/team-photos/placeholder-3.png" alt="" aria-hidden="true"/>
+            <h3 id="s3">Mobile Apps</h3>
+            <p>Cross-platform and native mobile solutions with great UX.</p>
+            <a class="learn-more" href="#">Learn More →</a>
+          </article>
+
+          <article class="service-card" aria-labelledby="s4">
+            <img src="images/team-photos/placeholder-4.png" alt="" aria-hidden="true"/>
+            <h3 id="s4">Consulting & DevOps</h3>
+            <p>Cloud infrastructure, CI/CD and performance optimization.</p>
+            <a class="learn-more" href="#">Learn More →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Preview -->
+    <section class="about-preview" aria-labelledby="about-preview-heading">
+      <div class="container">
+        <h2 id="about-preview-heading">About InnovateTech</h2>
+        <p>Founded by engineers and designers who care about impact, InnovateTech delivers reliable, maintainable software across domains.</p>
+        <p>We combine rigorous engineering with human-centered design to produce products that users love and businesses rely on.</p>
+
+        <div class="mission-vision">
+          <article>
+            <h3>Our Mission</h3>
+            <p>To empower teams with smart digital products that unlock growth.</p>
+          </article>
+          <article>
+            <h3>Our Vision</h3>
+            <p>To be a trusted partner for startups and enterprises building meaningful digital experiences.</p>
+          </article>
+        </div>
+
+        <dl class="stats">
+          <dt>Projects Delivered</dt><dd>120+</dd>
+          <dt>Active Clients</dt><dd>45</dd>
+          <dt>Avg. Time to MVP</dt><dd>3 months</dd>
+        </dl>
+      </div>
+    </section>
+
+    <aside class="newsletter" aria-label="Newsletter signup">
+      <div class="container">
+        <h3>Stay in the loop</h3>
+        <p>Sign up for occasional updates and case studies.</p>
+        <form action="#" method="post" class="newsletter-form">
+          <label for="nl-email" class="visually-hidden">Email address</label>
+          <input id="nl-email" type="email" name="email" placeholder="you@company.com" required />
+          <button class="btn" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </aside>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner container">
+      <div class="contact">
+        <p><strong>InnovateTech Solutions</strong></p>
+        <address>
+          123 Innovation Drive, Tech Park<br />
+          Bengaluru, Karnataka, India
+        </address>
+        <p>Email: <a href="mailto:hello@innovatetech.example">hello@innovatetech.example</a></p>
+        <p>Phone: <a href="tel:+911234567890">+91 12345 67890</a></p>
+      </div>
+
+      <div class="social">
+        <p>Follow us</p>
+        <ul>
+          <li><a href="#" aria-label="InnovateTech on Twitter">Twitter</a></li>
+          <li><a href="#" aria-label="InnovateTech on LinkedIn">LinkedIn</a></li>
+          <li><a href="#" aria-label="InnovateTech on GitHub">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="copyright">
+      <p>&copy; <span id="year"></span> InnovateTech Solutions. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // small script for toggling responsive nav and current year (keeps CSS-only main behavior but allows accessibility)
+    (function(){
+      document.getElementById('year').textContent = new Date().getFullYear();
+      var btn = document.getElementById('nav-toggle');
+      var nav = document.getElementById('main-nav');
+      btn.addEventListener('click', function(){
+        var expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!expanded));
+        nav.classList.toggle('open');
+      });
+    })();
+  </script>
+</body>
+</html>
